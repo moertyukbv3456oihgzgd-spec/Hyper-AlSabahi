@@ -390,3 +390,81 @@ footer {
   50% { transform: scale(1.05); }
   100% { transform: scale(1); }
 }
+
+
+
+
+
+
+
+/* =====================
+   RESPONSIVE IMPROVEMENTS
+===================== */
+@media (max-width: 768px) {
+
+  /* Hero Section */
+  .hero h1 {
+    font-size: 36px; /* أكبر على الموبايل */
+    line-height: 1.2;
+  }
+
+  .hero p {
+    font-size: 18px;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  /* العناوين في الأقسام */
+  section h2 {
+    font-size: 28px;
+  }
+
+  section p {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  /* Product Boxes */
+  .box {
+    width: 90%; /* يجعل الصناديق أكبر على الموبايل */
+    margin: 10px auto;
+    padding: 20px;
+  }
+
+  .box h3 {
+    font-size: 20px;
+  }
+
+  .box p {
+    font-size: 15px;
+  }
+
+  /* Order Form */
+  .order form {
+    max-width: 90%;
+  }
+
+  .order input,
+  .order textarea,
+  .order button {
+    font-size: 16px;
+    padding: 14px 16px;
+  }
+
+  /* WhatsApp & Call Buttons */
+  .whatsapp-button,
+  .call {
+    font-size: 16px;
+    padding: 14px 18px;
+  }
+
+  .whatsapp-button .icon,
+  .call .icon {
+    font-size: 20px;
+  }
+
+  /* المسافات أقل شويه */
+  section {
+    padding: 60px 10px;
+  }
+}
